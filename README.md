@@ -6,6 +6,10 @@
 > **Dedication.** *VX3 — from me, to the fabric, and to the four million.*  
 > — Robert Whitmore-Sweeney
 
+<!-- masidyn-support-us:start -->
+[![Support Us](https://img.shields.io/badge/Support_Us-One--Click_Checkout-10B981?style=for-the-badge)](https://buy.stripe.com/8x2fZh8Ui5VS61qb699sk01) · [Support Us](SUPPORT.md)
+<!-- masidyn-support-us:end -->
+
 **Status: DRAFT v0.6 — rails added.**  
 Nothing here is a claim that any model conforms. Conformance is a receipt, never a badge on a README.
 
